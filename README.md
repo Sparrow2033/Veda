@@ -10,7 +10,7 @@ MVP завершён, APK опубликован в GitHub Releases. Для ус
 
 ## Сборка
 
-Нужны Android Studio, JDK 17 и Android SDK 36. Используйте Gradle Wrapper 9.3.1 и Android Gradle Plugin 9.1.0 из репозитория.
+Нужны Android Studio, JDK 17 и Android SDK 36.1. Используйте Gradle Wrapper 9.3.1 и Android Gradle Plugin 9.1.0 из репозитория.
 
 ```bash
 ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug :app:checkstyle
